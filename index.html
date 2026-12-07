@@ -39,10 +39,20 @@ article blockquote{font:inherit;margin:var(--paragraph-gap) 0;padding:24px 0}
 article h2,article h3,article h4{color:var(--ink)}
 @media(max-width:900px){article{--paragraph-gap:24px}}
 @media(max-width:640px){article{font-size:19px;line-height:1.55;--paragraph-gap:23px}}
-.hero .byline{text-transform:none;letter-spacing:normal}</style></head>
+.hero .byline{text-transform:none;letter-spacing:normal}
+/* Align the two author credentials to the bottom of the portrait. */
+.hero{align-items:stretch}
+.hero-portrait{align-self:start}
+.hero-copy{display:grid;grid-template-rows:minmax(0,1fr) auto;align-items:center;padding:0;gap:20px}
+.hero-title-block{padding:24px 0}
+.hero .facts{width:100%;max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;padding:20px 0;align-self:end}
+.hero .facts>div{justify-content:center;min-width:0}
+.hero .facts strong{font-size:clamp(23px,2.4vw,36px)}
+.hero .facts span{font-size:clamp(11px,1.15vw,15px)}
+@media(max-width:640px){.hero-copy{display:block;padding:0}.hero-title-block{padding:34px 0 25px}.hero .facts{margin:0;padding:16px 0}.hero .facts strong{font-size:23px}.hero .facts span{font-size:11px}}
+</style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
-<main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ</div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div></section>
-<div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div><div><strong>5 шагов</strong><span>от желания к плану</span></div></div>
+<main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ</div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
 <div class="editorial"><aside><div class="sticky"><div class="eyebrow">В ЭТОМ ГИДЕ</div><nav aria-label="Содержание"><a href="#about">Давайте знакомиться</a><a href="#mistakes">Почему не получается</a><a href="#plan">Как начать копить</a><a href="#tracker">Ваш личный трекер</a></nav><div class="aside-note">Деньги — это свобода.<br>А привычки помогают<br>к ней прийти.</div></div></aside><article id="about"><div class="intro-text"><p class="intro-greeting"><strong>Привет! Я Саша.</strong></p>
 <p class="intro-credentials"><strong>Последние 10+ лет я занимаюсь финансовым бизнес-планированием для крупных компаний, а ещё я магистр социологии и хорошо понимаю, как деньги влияют на людей и наши решения.</strong></p>
 <p class="intro-after-photo">До 25 лет мои финансовые привычки были ужасными. Зарплата улетала за неделю, приходилось брать в долг, а с новой зарплаты — отдавать долги.</p>
