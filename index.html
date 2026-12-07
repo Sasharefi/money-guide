@@ -50,6 +50,28 @@ article h2,article h3,article h4{color:var(--ink)}
 .hero .facts strong{font-size:clamp(23px,2.4vw,36px)}
 .hero .facts span{font-size:clamp(11px,1.15vw,15px)}
 @media(max-width:640px){.hero-copy{display:block;padding:0}.hero-title-block{padding:34px 0 25px}.hero .facts{margin:0;padding:16px 0}.hero .facts strong{font-size:23px}.hero .facts span{font-size:11px}}
+
+/* Neutral text baseline for the next editorial pass. */
+@media screen{
+  article,.tracker-section,.closing,footer{font:400 19px/1.55 var(--sans);color:#484848;letter-spacing:normal}
+  article :is(p,h2,h3,h4,ul,li,blockquote,strong,b,em,span),
+  .tracker-section :is(h2,p,div,label,input,button,strong,b,em,span),
+  .closing :is(h2,p,a),footer :is(p,span){font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
+  article .intro-text p:not(.intro-greeting),article :is(h2,h3,h4,ul,blockquote){font:inherit;color:inherit;margin:0 0 var(--paragraph-gap);padding-top:0;border:0}
+  article .intro-text p strong,article strong,article b,article em{font-weight:400;font-style:normal}
+  article h3 span{display:block;font:inherit;color:inherit;margin:0 0 .4em}
+  article .intro-text{margin-bottom:var(--paragraph-gap)}
+  article blockquote{padding:0}
+  article .intro-greeting strong{font-weight:600}
+  .tracker-section .eyebrow,.tracker-heading h2 em,.tracker-meta strong,.tracker-total strong,.tracker-total b{font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
+  .tracker-section .hint,.tracker-section .actions .button,.tracker-section .reset,.closing .button{font:inherit;letter-spacing:normal;text-transform:none}
+  .tracker-section .button,.closing .button{color:#fff}
+  .tracker-total b,.tracker-meta strong{font:inherit}
+  footer{flex-wrap:wrap}
+}
+@media screen and (max-width:640px){
+  article,.tracker-section,.closing,footer{font-size:16px;line-height:1.55}
+}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ</div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
