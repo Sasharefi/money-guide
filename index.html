@@ -82,7 +82,7 @@ article .intro-text p.intro-greeting{margin-bottom:22px}
 article .intro-text{margin-bottom:24px}
 @media(max-width:640px){article .intro-text p{margin-bottom:12px}article .intro-text p.intro-greeting{margin-bottom:18px}article .intro-text{margin-bottom:20px}}
 
-article .intro-text p.editorial-quote:not(.intro-greeting){font:italic 400 30px/1.5 'EB Garamond','Times New Roman',serif;color:#171717;letter-spacing:normal;margin:24px 0}
+article .intro-text p.editorial-quote:not(.intro-greeting){font:italic 400 30px/1.5 var(--editorial-italic);color:#171717;letter-spacing:normal;margin:24px 0}
 @media(max-width:640px){article .intro-text p.editorial-quote:not(.intro-greeting){font-size:25px;margin:20px 0}}
 
 .hero .eyebrow-detail{display:block;text-transform:none;letter-spacing:normal;font-weight:400;margin:1px 0 0;line-height:1.15}
@@ -91,6 +91,10 @@ article .intro-text p.editorial-quote:not(.intro-greeting){font:italic 400 30px/
 
 /* No blank space between regular introduction paragraphs. Preserve editorial accents. */
 article .intro-text p:not(.intro-greeting):not(.editorial-quote){margin-top:0;margin-bottom:0}
+
+:root{--editorial-italic:'Adobe Garamond Pro','AGaramondPro','Garamond Premier Pro','EB Garamond',Georgia,serif}
+article em,article i{font-family:var(--editorial-italic);font-style:italic;font-weight:400;font-synthesis:none}
+article .intro-text p.editorial-quote:not(.intro-greeting){font-synthesis:none;font-kerning:normal;font-optical-sizing:auto}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ<span class="eyebrow-detail">для женщин</span></div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
