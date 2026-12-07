@@ -100,19 +100,12 @@ article .intro-text p.editorial-quote:not(.intro-greeting){font-synthesis:none;f
 article,article p,article ul,article li,article h2,article h3,article h4,article blockquote,article .intro-text p:not(.intro-greeting),article .intro-text p.editorial-quote:not(.intro-greeting){line-height:1.45}
 article .intro-text p.intro-greeting{line-height:1.12}
 
-/* Editorial introduction: compact, consistent rhythm with quiet italic accents. */
+/* Introduction uses the same article measure and paragraph rhythm as the mistakes section. */
 @media screen{
-  article .intro-text.intro-vogue{max-width:680px;margin:0 auto 30px;padding:0;display:block;font:400 16px/1.45 var(--sans);color:#484848;text-align:left}
-  article .intro-text.intro-vogue p:not(.intro-greeting){font:inherit;letter-spacing:normal;color:inherit;margin:0 0 9px;padding:0;max-width:none;border:0;text-wrap:pretty}
-  article .intro-text.intro-vogue p.intro-greeting{font:500 34px/1.18 var(--sans);letter-spacing:-.04em;color:var(--ink);margin:0 0 18px;text-wrap:balance}
-  article .intro-text.intro-vogue p.intro-italic:not(.intro-greeting){font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:1em;font-weight:400;font-style:italic;line-height:1.45;color:#252525;margin:12px 0;font-synthesis:none}
-  article .intro-text.intro-vogue p:last-child{margin-bottom:0}
-}
-@media screen and (max-width:640px){
-  article .intro-text.intro-vogue{font-size:15px;line-height:1.45;margin-bottom:24px}
-  article .intro-text.intro-vogue p.intro-greeting{font-size:28px;line-height:1.18;margin-bottom:16px}
-  article .intro-text.intro-vogue p:not(.intro-greeting){margin-bottom:8px}
-  article .intro-text.intro-vogue p.intro-italic:not(.intro-greeting){margin:10px 0}
+  article .intro-text.intro-vogue{max-width:none;width:auto;margin:0 0 var(--paragraph-gap);padding:0;display:block;font:inherit;color:inherit;text-align:inherit}
+  article .intro-text.intro-vogue p,article .intro-text.intro-vogue p:not(.intro-greeting),article .intro-text.intro-vogue p.intro-greeting{font:inherit;letter-spacing:normal;color:inherit;margin:0 0 var(--paragraph-gap);padding:0;max-width:none;border:0;text-wrap:wrap}
+  article .intro-text.intro-vogue p.intro-italic:not(.intro-greeting){font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:1em;font-weight:400;font-style:italic;line-height:inherit;color:inherit;margin:0 0 var(--paragraph-gap);font-synthesis:none}
+  article .intro-text.intro-vogue p:last-child:not(.intro-greeting){margin-bottom:0}
 }
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
