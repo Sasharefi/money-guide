@@ -157,6 +157,33 @@ article .intro-text .pinned-quote p strong {
 article .intro-text .intro-greeting > strong { font-weight: 700; }
 article h3 .mistake-label { font-weight: 700; }
 article p.list-intro { margin-bottom: 0; }
+/* The original lettering follows the diagonal of the photograph. */
+.intro-divider-with-sticker {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 2vw, 20px);
+  margin: clamp(24px, 3vw, 40px) 0;
+}
+.intro-divider-with-sticker::before, .intro-divider-with-sticker::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--line);
+}
+.intro-sticker {
+  position: relative;
+  width: min(60%, 15rem);
+  aspect-ratio: 3.8;
+}
+.intro-sticker img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 73%;
+  height: auto;
+  transform: translate(-50%, -50%) rotate(45deg);
+  clip-path: polygon(0.0% 86.5%, 1.8% 82.3%, 4.5% 78.1%, 7.3% 72.6%, 10.0% 68.0%, 12.7% 65.2%, 15.4% 62.5%, 18.1% 60.1%, 20.8% 57.6%, 23.6% 55.2%, 26.3% 53.6%, 29.0% 51.6%, 31.7% 49.4%, 34.4% 47.0%, 37.2% 44.8%, 39.9% 43.2%, 42.6% 42.4%, 45.3% 41.5%, 48.0% 40.8%, 50.8% 39.4%, 53.5% 37.6%, 56.2% 36.2%, 58.9% 35.3%, 61.6% 34.7%, 64.4% 31.7%, 67.1% 29.3%, 69.8% 26.3%, 72.5% 22.3%, 75.2% 18.5%, 77.9% 8.3%, 80.7% 4.0%, 83.4% 1.6%, 86.1% 0.3%, 88.8% 0.0%, 91.5% 0.0%, 94.3% 0.9%, 97.0% 2.7%, 99.7% 6.5%, 100.0% 7.6%, 100.0% 12.8%, 99.7% 14.1%, 97.0% 23.8%, 94.3% 28.9%, 91.5% 33.2%, 88.8% 37.1%, 86.1% 40.2%, 83.4% 43.3%, 80.7% 45.7%, 77.9% 48.4%, 75.2% 51.0%, 72.5% 53.3%, 69.8% 54.9%, 67.1% 55.7%, 64.4% 56.1%, 61.6% 57.6%, 58.9% 59.2%, 56.2% 60.7%, 53.5% 61.5%, 50.8% 62.2%, 48.0% 63.5%, 45.3% 65.9%, 42.6% 68.2%, 39.9% 70.1%, 37.2% 72.2%, 34.4% 74.1%, 31.7% 78.4%, 29.0% 82.4%, 26.3% 86.0%, 23.6% 89.6%, 20.8% 94.9%, 18.1% 97.6%, 15.4% 99.3%, 12.7% 100.0%, 10.0% 100.0%, 7.3% 99.9%, 4.5% 98.5%, 1.8% 96.1%, 0.0% 92.6%);
+  mix-blend-mode: multiply;
+}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ<span class="eyebrow-detail">для женщин</span></div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
@@ -173,7 +200,9 @@ article p.list-intro { margin-bottom: 0; }
 </blockquote>
 <p>И хочу поделиться своим опытом, чтобы у каждой женщины была возможность жить так, как хочется именно ей.</p>
 </div>
-<hr class="intro-divider">
+<div class="intro-divider-with-sticker" id="intro-divider">
+  <span class="intro-sticker"><img src="images/you-can-and-you-will.jpg" alt="You can and you will" width="663" height="673" loading="lazy"></span>
+</div>
 <p id="mistakes">Для начала <strong class="takeaway">хочу разобрать основные ошибки,</strong> которые чаще всего мешают создавать накопления. Я думаю, многие себя здесь узнают, расскажите потом, какая из ошибок больше всего относится к вам :)</p>
 <h3><span class="mistake-label">Первая ошибка</span>Вы не планируете, на что потратить деньги</h3>
 <p class="pinned-quote example"><svg class="quote-pin" aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#guide-pin-shape"/></svg>Вам приходит зарплата на карту, и вы начинаете тратить: на любимый торт, потому что пришла зарплата; на доставку, потому что устали и хочется поесть по-быстрому; на билет в театр, потому что давно хотели.</p>
