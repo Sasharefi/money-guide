@@ -275,7 +275,7 @@ article .savings-conclusion .closing-star{flex:0 0 min(28%,180px);width:min(28%,
 @media(max-width:640px){article .savings-conclusion{gap:12px;margin:22px 0 28px;padding:14px 0;}article .savings-conclusion .closing-star{flex-basis:32%;width:32%;}}
 
 /* Cumulative row milestones in the printable savings tracker. */
-.tracker-row-total{display:none;}
+.tracker-grid:has(.tracker-row-total){grid-template-columns:repeat(10,minmax(0,1fr)) minmax(0,max-content);align-items:center;}.tracker-grid .tracker-row-total{display:block;text-align:right;font:600 clamp(9px,1.05vw,12px)/1.2 var(--sans);white-space:nowrap;padding-left:4px;font-variant-numeric:tabular-nums;}.tracker-grid button{width:100%;}@media screen and (max-width:640px){.tracker-grid:has(.tracker-row-total){gap:3px;}.tracker-grid .tracker-row-total{font-size:9px;padding-left:2px;}}
 @media print{.tracker-grid:has(.tracker-row-total){grid-template-columns:repeat(10,minmax(0,1fr)) minmax(100px,auto);gap:5px;align-items:center;}.tracker-grid .tracker-row-total{display:block;text-align:right;font:600 10pt/1.2 var(--sans);white-space:nowrap;padding-left:6px;font-variant-numeric:tabular-nums;}.tracker-card{break-inside:avoid;}.tracker-grid button{width:100%;}}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
