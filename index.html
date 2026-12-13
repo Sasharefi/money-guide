@@ -108,7 +108,14 @@ article .intro-text p.intro-greeting{line-height:1.12}
   article .intro-text.intro-vogue p:last-child:not(.intro-greeting){margin-bottom:0}
 }
 article h2.practice-heading { font-weight: 700; }
-article .practice-example { display: block; width: 100%; max-width: 32rem; height: auto; margin: 0 auto var(--paragraph-gap); }
+article .practice-examples {
+  display: grid;
+  grid-template-columns: minmax(0, 1.432fr) minmax(0, .794fr);
+  align-items: start;
+  gap: clamp(8px, 2vw, 18px);
+  margin: 0 0 var(--paragraph-gap);
+}
+article .practice-examples img { display: block; width: 100%; height: auto; }
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ<span class="eyebrow-detail">для женщин</span></div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
@@ -130,9 +137,11 @@ article .practice-example { display: block; width: 100%; max-width: 32rem; heigh
 <h2 class="practice-heading" id="predictable-spending">Второй шаг — сделать деньги предсказуемыми</h2>
 <p>Для меня это самая неприятная и скучная часть всей практики, но без неё сложно двигаться дальше.</p>
 <p>Для начала стоит открыть банковское приложение и честно посмотреть на свои траты за последние один-два месяца. Составлять подробную таблицу не нужно. Достаточно посмотреть разбивку по категориям, чтобы понять, на что и сколько денег ушло. Думаю, некоторые суммы вас удивят.</p>
-<img class="practice-example" src="images/bank-operations.jpg" width="1280" height="894" loading="lazy" alt="Банковское приложение показывает расходы за выбранный период и отдельную покупку на Ozon.">
 <p>А ещё я советую зайти в Ozon или Wildberries и посмотреть, сколько денег вы потратили там за год. Уверена, после этого вы по-новому взглянете на свои покупки.</p>
-<img class="practice-example" src="images/marketplace-spending.jpg" width="1016" height="1280" loading="lazy" alt="С 1 января по 13 декабря на маркетплейсах потрачено 98 471 ₽. На диаграмме около половины расходов приходится на Ozon.">
+<div class="practice-examples">
+  <a href="images/bank-operations.jpg"><img src="images/bank-operations.jpg" width="1280" height="894" loading="lazy" alt="Банковское приложение показывает расходы за выбранный период и отдельную покупку на Ozon."></a>
+  <a href="images/marketplace-spending.jpg"><img src="images/marketplace-spending.jpg" width="1016" height="1280" loading="lazy" alt="С 1 января по 13 декабря на маркетплейсах потрачено 98 471 ₽. На диаграмме около половины расходов приходится на Ozon."></a>
+</div>
 <h2 id="mistakes">Почему не получается копить</h2>
 <h3><span>Первая ошибка</span>Вы не планируете, на что потратить деньги</h3>
 <p>Вам приходит зарплата на карту, и вы начинаете тратить: на любимый торт, потому что пришла зарплата; на доставку, потому что устали и хочется поесть по-быстрому; на билет в театр, потому что давно хотели.</p>
