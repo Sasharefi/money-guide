@@ -232,15 +232,15 @@ article .practice-intro + h2.practice-heading { margin-top: 32px; padding-top: 2
 }
 article .savings-example .pinned-quote { margin: 0; }
 .savings-example img { display: block; width: 100%; height: auto; }
-.money-formulas { width: 100%; border-collapse: collapse; margin: 0 0 .85em; font-size: .9em; line-height: 1.35; text-align: left; }
-.money-formulas caption { text-align: left; margin-bottom: .35em; }
-.money-formulas th, .money-formulas td { padding: .3em .2em; border-block: 1px solid var(--line); vertical-align: middle; }
-.money-formulas th { font-weight: 400; }
-article .money-formulas strong { white-space: nowrap; font-weight: 700; color: var(--ink); }
-@media (max-width: 760px) {
-  .money-formulas th, .money-formulas td { display: block; border: 0; padding: 0; }
-  .money-formulas tr { display: block; border-top: 1px solid var(--line); padding: .25em 0; }
-}
+.money-formulas { display: block; width: 100%; margin: 0 0 .85em; font: inherit; text-align: left; }
+.money-formulas caption { display: block; margin-bottom: .5em; text-align: left; }
+.money-formulas tbody { display: block; padding: 0 clamp(10px, 2vw, 18px); background: #fff; border: 1px solid #d6d6d6; border-radius: 12px; }
+.money-formulas tr { display: block; padding: .8em 0; }
+.money-formulas tr + tr { border-top: 1px solid #dedede; }
+.money-formulas th, .money-formulas td { display: block; padding: 0; text-align: left; }
+.money-formulas th { font-size: .88em; font-weight: 400; color: #505050; }
+.money-formulas td { margin-top: .35em; }
+article .money-formulas strong { white-space: nowrap; font-size: clamp(13px, 2.45vw, 18px); font-weight: 700; color: #171717; }
 @media (max-width: 470px) {
   .savings-example > div { display: contents; }
   .savings-example > div > :is(h3, table) { grid-column: 1 / -1; }
