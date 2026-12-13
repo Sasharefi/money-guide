@@ -232,6 +232,15 @@ article .practice-intro + h2.practice-heading { margin-top: 32px; padding-top: 2
 }
 article .savings-example .pinned-quote { margin: 0; }
 .savings-example img { display: block; width: 100%; height: auto; }
+.money-formulas { width: 100%; border-collapse: collapse; margin: 0 0 1.25em; font: inherit; text-align: left; }
+.money-formulas caption { text-align: left; margin-bottom: .6em; }
+.money-formulas th, .money-formulas td { padding: .55em .3em; border-block: 1px solid var(--line); vertical-align: middle; }
+.money-formulas th { font-weight: 400; }
+article .money-formulas strong { font-weight: 700; color: var(--ink); }
+@media (max-width: 700px) {
+  .money-formulas th, .money-formulas td { display: block; border: 0; padding: .25em 0; }
+  .money-formulas tr { display: block; border-top: 1px solid var(--line); padding: .35em 0; }
+}
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ<span class="eyebrow-detail">для женщин</span></div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
@@ -308,6 +317,13 @@ article .savings-example .pinned-quote { margin: 0; }
 <div class="savings-example">
   <div>
     <h3 id="separate-accounts"><span class="step-number">Четвертый шаг</span>Откладывайте в день зарплаты на отдельный счет</h3>
+    <table class="money-formulas">
+      <caption>По сути, мы меняем саму формулу управления деньгами:</caption>
+      <tbody>
+        <tr><th scope="row">Остаточный принцип</th><td><strong>Доходы − Расходы = Накопления</strong></td></tr>
+        <tr><th scope="row">Принцип «Сначала заплати себе»</th><td><strong>Доходы − Накопления = Расходы</strong></td></tr>
+      </tbody>
+    </table>
     <p>Пока все лежит в одной куче, не разберешь, где деньги на жизнь, а где накопления. И всегда есть соблазн потратить лишнее.</p>
     <p class="pinned-quote example"><svg class="quote-pin" aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#guide-pin-shape"/></svg>Я открываю накопительные счета прямо в приложении банка и даже могу переименовать их для удобства под разные цели (отпуск, ремонт, подарки и т.д.). И самое важное, что деньги лежат под процентом, а это помогает деньгам обесцениваться меньше.</p>
   </div>
