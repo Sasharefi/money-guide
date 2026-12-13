@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Путь к финансовой свободе — Саша Арефьева</title><meta name="description" content="Личный опыт Саши Арефьевой: пять шагов к накоплениям, привычки и интерактивный трекер вашей цели."><meta name="theme-color" content="#ffffff"><style id="editorial-style">
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap');
 :root{--ink:#171717;--muted:#666;--line:#dedede;--paper:#fff;--sans:'Manrope',Arial,Helvetica,sans-serif;--serif:'Lora',Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-underline-offset:4px}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #444;outline-offset:4px}
 .topbar{max-width:1600px;margin:auto;padding:21px clamp(22px,3.5vw,56px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:12px}.topbar a{text-decoration:none}.brand{font-size:17px;font-weight:600;letter-spacing:-.03em}.brand span{display:block;color:var(--muted);font-size:11px;font-weight:400;letter-spacing:.04em}.topbar>a:last-child{font-size:13px;color:#444}
@@ -8,13 +8,37 @@
 .hero-caption{border-top:1px solid var(--line);max-width:1600px;margin:0 auto;padding:14px clamp(22px,3.5vw,56px);font-size:12px;color:#666}.guide-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:15px 26px;padding:48px 22px 40px}.button{background:#202020;color:white;border:1px solid #202020;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 22px;border-radius:0;font:600 13px/1.4 var(--sans);cursor:pointer}.button:hover{background:#444}.button-outline{background:#fff;color:#202020;border:1px solid #c8c8c8;border-radius:100px;padding:16px 27px;text-transform:uppercase;letter-spacing:.06em}.button-outline:hover{background:#f3f3f3}.text-link{font-size:14px;text-decoration:underline}
 .facts{max-width:860px;margin:0 auto 38px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:20px 0}.facts>div{display:flex;flex-direction:column;text-align:center;padding:0 12px;border-right:1px solid var(--line)}.facts>div:last-child{border:0}.facts strong{font:500 27px/1.2 var(--sans);letter-spacing:-.04em}.facts span{font-size:12px;color:var(--muted);margin-top:5px}
 .editorial{max-width:1100px;margin:0 auto;padding:0 30px}.editorial aside{margin:0 auto 64px;max-width:860px;padding:0 0 24px;border-bottom:1px solid var(--line)}.sticky{position:static}.sticky>.eyebrow,.aside-note{display:none}.sticky nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 26px}.sticky nav a{font:500 12px/1.5 var(--sans);text-decoration:none;color:#555}.sticky nav a:hover{text-decoration:underline}
+article{max-width:780px;margin:0 auto;font:400 clamp(19px,1.75vw,23px)/1.76 var(--serif);overflow-wrap:break-word}article p{margin:0 0 24px}article ul{padding-left:24px;margin:0 0 27px}article li+li{margin-top:9px}article strong{font-weight:600}.intro-text{margin-bottom:72px}.intro-text .intro-greeting{font:500 clamp(32px,3.5vw,49px)/1.2 var(--sans);letter-spacing:-.045em;margin-bottom:26px}.intro-greeting strong{font-weight:500}.intro-text .intro-credentials{font-size:inherit;color:#333}.intro-credentials strong{font-weight:400}.intro-text .intro-after-photo{font-size:clamp(23px,2.3vw,30px);line-height:1.55;margin-top:35px}.intro-text .intro-highlight{font:500 clamp(26px,3vw,40px)/1.25 var(--sans);letter-spacing:-.035em;margin:42px 0 20px}.intro-highlight strong{font-weight:500}.intro-text .intro-last{margin-top:34px}
+article h2{border-top:1px solid var(--line);padding-top:37px;margin:78px 0 34px;font:500 clamp(34px,4vw,51px)/1.17 var(--sans);letter-spacing:-.045em}article h3{margin:48px 0 18px;font:600 clamp(24px,2.6vw,32px)/1.25 var(--sans);letter-spacing:-.03em}article h3 span{display:block;font:600 11px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:11px}article h4{font:600 21px/1.35 var(--sans);margin:36px 0 14px}blockquote{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:55px 0 74px;padding:30px 0;font:italic 400 clamp(26px,3vw,36px)/1.4 var(--serif)}
 .tracker-section{background:#fafafa;border-block:1px solid var(--line);padding:64px max(24px,calc((100vw - 1060px)/2));display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}.tracker-heading{padding-top:8px}.tracker-heading h2,.closing h2{font:500 clamp(32px,3.4vw,46px)/1.15 var(--sans);letter-spacing:-.045em;margin:20px 0}.tracker-heading h2 em{font-style:normal}.tracker-heading p{font-family:var(--serif);font-size:18px;color:#555}.tracker-card{min-width:0;background:#fff;border:1px solid var(--line);padding:25px}.tracker-form{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;margin-bottom:25px}.tracker-form label{font-size:12px;font-weight:600}input{display:block;width:100%;margin-top:8px;border:1px solid #c8c8c8;border-radius:0;padding:10px;font-size:14px;color:var(--ink);background:#fff}input:invalid{border-color:#a34b42}.tracker-meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;gap:10px;margin-bottom:15px}.tracker-meta strong{font-size:16px;overflow-wrap:anywhere}.tracker-meta span{text-align:right;flex-shrink:0}.tracker-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}.tracker-grid button{aspect-ratio:1;min-width:0;padding:0;border-radius:0;border:1px solid #c8c8c8;background:#fafafa;cursor:pointer}.tracker-grid button[aria-pressed=true]{background:#343434;border-color:#343434}.tracker-grid button:not([aria-pressed=true]):hover{background:#ddd}.tracker-total{display:flex;justify-content:space-between;gap:8px;padding:17px 0 10px;font-size:13px}.tracker-total strong{display:block;font-size:22px}.tracker-total b{font:500 32px var(--sans)}.hint{font:400 12px/1.6 var(--sans);color:#666;margin:12px 0}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}.actions .button{font-size:12px;padding:11px 13px}.reset{background:none;border:0;text-decoration:underline;color:#555;font-size:12px;cursor:pointer;padding:7px 0}#status{font-size:13px;margin:0}
 .closing{max-width:780px;margin:72px auto;padding:0 30px;text-align:center}.closing p{color:#555;font:400 18px/1.6 var(--serif)}.closing .button{margin-top:10px}footer{max-width:1400px;margin:0 auto;padding:24px 30px 36px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:11px;color:#666}footer p{max-width:510px;margin:0}.reading-progress{position:fixed;top:0;left:0;height:2px;background:#222;width:0;z-index:5;pointer-events:none}
 @media(min-width:1200px){.hero-portrait{max-height:calc(100vh - 135px);aspect-ratio:auto;height:clamp(560px,66vw,920px)}}
 @media(max-width:900px){.facts{margin-left:24px;margin-right:24px}.tracker-section{gap:26px}.tracker-form{grid-template-columns:1fr}.tracker-card{padding:20px}.hero .lead{margin-bottom:24px}}
-@media(max-width:640px){.topbar{padding:16px 20px}.brand{font-size:15px}.topbar>a:last-child{font-size:12px}.hero{grid-template-columns:1fr;gap:0;padding:18px 20px 24px}.hero-portrait{aspect-ratio:4/5;max-height:580px}.hero-copy{padding:34px 0 8px}.hero h1{font-size:clamp(38px,10.5vw,56px);margin:16px auto 18px}.hero .subtitle{font-size:24px}.hero .lead{font-size:16px;margin-bottom:23px}.hero .byline{font-size:11px}.hero-caption{padding:12px 20px;font-size:11px}.guide-actions{padding:28px 20px;gap:12px}.button-outline{font-size:11px;padding:14px 20px}.facts{margin:0 20px 25px;padding:16px 0}.facts>div{padding:0 6px}.facts strong{font-size:21px}.facts span{font-size:10px;line-height:1.45}.editorial{padding:0 22px}.editorial aside{margin-bottom:36px;padding-bottom:18px}.sticky nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sticky nav a{font-size:11px}.tracker-section{display:block;padding:36px 18px}.tracker-card{margin-top:25px;padding:17px}.tracker-grid{gap:4px}.closing{margin:48px 0;padding:0 22px}footer{display:block;padding:22px}footer p{margin-top:10px}}
+@media(max-width:640px){.topbar{padding:16px 20px}.brand{font-size:15px}.topbar>a:last-child{font-size:12px}.hero{grid-template-columns:1fr;gap:0;padding:18px 20px 24px}.hero-portrait{aspect-ratio:4/5;max-height:580px}.hero-copy{padding:34px 0 8px}.hero h1{font-size:clamp(38px,10.5vw,56px);margin:16px auto 18px}.hero .subtitle{font-size:24px}.hero .lead{font-size:16px;margin-bottom:23px}.hero .byline{font-size:11px}.hero-caption{padding:12px 20px;font-size:11px}.guide-actions{padding:28px 20px;gap:12px}.button-outline{font-size:11px;padding:14px 20px}.facts{margin:0 20px 25px;padding:16px 0}.facts>div{padding:0 6px}.facts strong{font-size:21px}.facts span{font-size:10px;line-height:1.45}.editorial{padding:0 22px}.editorial aside{margin-bottom:36px;padding-bottom:18px}.sticky nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sticky nav a{font-size:11px}article{font-size:19px;line-height:1.7}.intro-text .intro-after-photo{font-size:23px}.intro-text{margin-bottom:48px}article h2{margin:54px 0 25px;padding-top:27px;font-size:36px}article h3{margin-top:35px;font-size:26px}article h4{font-size:20px}blockquote{margin:40px 0 50px}.tracker-section{display:block;padding:36px 18px}.tracker-card{margin-top:25px;padding:17px}.tracker-grid{gap:4px}.closing{margin:48px 0;padding:0 22px}footer{display:block;padding:22px}footer p{margin-top:10px}}
 @page{size:A4;margin:16mm}@media print{body{background:#fff;color:#171717}body>*:not(main),main>*:not(.tracker-section){display:none!important}.tracker-section{display:block;background:white;padding:0;border:0}.tracker-heading .eyebrow,.tracker-heading p,.tracker-form,.actions,.hint,#status{display:none!important}.tracker-heading h2{font-size:26px;margin:0 0 20px}.tracker-card{padding:22px;border:1px solid #aaa;max-width:650px;margin:0 auto}.tracker-grid{gap:7px}.tracker-grid button{print-color-adjust:exact;-webkit-print-color-adjust:exact}.tracker-meta{font-size:17px}.tracker-meta strong{font-size:24px}.tracker-total strong{font-size:27px}}
 .hero .byline a{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.hero .byline a:hover{color:#666}
+/* Consistent article typography: regular body copy, separate heading hierarchy. */
+article{max-width:780px;margin:0 auto;font:400 21px/1.72 var(--sans);color:var(--ink);text-align:left}
+article p,article .intro-text p{font:inherit;letter-spacing:normal;color:inherit;margin:0 0 24px;max-width:none}
+article ul{font:inherit;margin:0 0 24px;padding-left:26px}
+article li{font:inherit}article li+li{margin-top:8px}
+article .intro-text p strong,article strong{font-weight:600}
+article .intro-text{margin-bottom:64px}
+article h2{font:500 40px/1.2 var(--sans);letter-spacing:-.035em;margin:64px 0 28px;padding-top:32px}
+article h3{font:600 28px/1.3 var(--sans);letter-spacing:-.025em;margin:40px 0 18px}
+article h3 span{font:600 12px/1.5 var(--sans);letter-spacing:.12em;margin-bottom:8px}
+article h4{font:600 22px/1.35 var(--sans);letter-spacing:-.015em;margin:32px 0 16px}
+article blockquote{font:italic 400 21px/1.72 var(--sans);margin:36px 0 48px;padding:24px 0}
+@media(max-width:640px){article{font-size:18px;line-height:1.72}article p,article .intro-text p,article ul{margin-bottom:20px}article .intro-text{margin-bottom:44px}article h2{font-size:32px;margin:48px 0 24px;padding-top:24px}article h3{font-size:25px;margin:32px 0 16px}article h4{font-size:21px;margin:28px 0 14px}article blockquote{font-size:18px;line-height:1.72;margin:32px 0 40px}}
+
+/* Match article copy to the cover lead, with a uniform paragraph rhythm. */
+article{font:400 19px/1.55 var(--sans);color:#484848;--paragraph-gap:34px}
+article p,article .intro-text p,article ul{font:inherit;letter-spacing:normal;color:inherit;margin:0 0 var(--paragraph-gap)}
+article li{font:inherit}article li+li{margin-top:.5em}
+article blockquote{font:inherit;margin:var(--paragraph-gap) 0;padding:24px 0}
+article h2,article h3,article h4{color:var(--ink)}
+@media(max-width:900px){article{--paragraph-gap:24px}}
+@media(max-width:640px){article{font-size:16px;line-height:1.55;--paragraph-gap:23px}}
 .hero .byline{text-transform:none;letter-spacing:normal}
 /* Align the two author credentials to the bottom of the portrait. */
 .hero{align-items:stretch}
@@ -29,9 +53,16 @@
 
 /* Neutral text baseline for the next editorial pass. */
 @media screen{
-  .tracker-section,.closing,footer{font:400 16px/1.45 var(--sans);color:#484848;letter-spacing:normal}
+  article,.tracker-section,.closing,footer{font:400 16px/1.45 var(--sans);color:#484848;letter-spacing:normal}
+  article :is(p,h2,h3,h4,ul,li,blockquote,strong,b,em,span),
   .tracker-section :is(h2,p,div,label,input,button,strong,b,em,span),
   .closing :is(h2,p,a),footer :is(p,span){font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
+  article .intro-text p:not(.intro-greeting),article :is(h2,h3,h4,ul,blockquote){font:inherit;color:inherit;margin:0 0 var(--paragraph-gap);padding-top:0;border:0}
+  article .intro-text p strong,article strong,article b,article em{font-weight:400;font-style:normal}
+  article h3 span{display:block;font:inherit;color:inherit;margin:0 0 .4em}
+  article .intro-text{margin-bottom:var(--paragraph-gap)}
+  article blockquote{padding:0}
+  article .intro-greeting strong{font-weight:600}
   .tracker-section .eyebrow,.tracker-heading h2 em,.tracker-meta strong,.tracker-total strong,.tracker-total b{font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
   .tracker-section .hint,.tracker-section .actions .button,.tracker-section .reset,.closing .button{font:inherit;letter-spacing:normal;text-transform:none}
   .tracker-section .button,.closing .button{color:#fff}
@@ -39,76 +70,43 @@
   footer{flex-wrap:wrap}
 }
 @media screen and (max-width:640px){
-  .tracker-section,.closing,footer{font-size:15px;line-height:1.45}
+  article,.tracker-section,.closing,footer{font-size:15px;line-height:1.45}
 }
+
+article .intro-text p.intro-greeting{font:500 clamp(33px,calc(4.7vw - 3px),73px)/1.12 var(--sans);letter-spacing:-.055em;color:var(--ink);margin:0 0 var(--paragraph-gap);text-wrap:balance}
+@media(max-width:640px){article .intro-text p.intro-greeting{font-size:clamp(35px,calc(10.5vw - 3px),53px)}}
+
+/* Compact spacing in the introduction only. */
+article .intro-text p{margin-bottom:14px}
+article .intro-text p.intro-greeting{margin-bottom:22px}
+article .intro-text{margin-bottom:24px}
+@media(max-width:640px){article .intro-text p{margin-bottom:12px}article .intro-text p.intro-greeting{margin-bottom:18px}article .intro-text{margin-bottom:20px}}
+
+article .intro-text p.editorial-quote:not(.intro-greeting){font:italic 400 1em/1.45 var(--editorial-italic);color:inherit;letter-spacing:normal;margin:0}
+@media(max-width:640px){article .intro-text p.editorial-quote:not(.intro-greeting){font-size:1em;margin:0}}
 
 .hero .eyebrow-detail{display:block;text-transform:none;letter-spacing:normal;font-weight:400;margin:1px 0 0;line-height:1.15}
 
 .hero .eyebrow{line-height:1.15;text-wrap:balance}
 
+/* No blank space between regular introduction paragraphs. Preserve editorial accents. */
+article .intro-text p:not(.intro-greeting):not(.editorial-quote){margin-top:0;margin-bottom:0}
 
-/* Article typography */
-article {
-  --article-body: 'EB Garamond', Georgia, 'Times New Roman', serif;
-  --article-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-  max-width: 62rem;
-  margin-inline: auto;
-  padding-block: clamp(2.5rem, 6vw, 6rem);
-  font: 400 clamp(1.25rem, 1.65vw, 1.55rem)/1.48 var(--article-body);
-  color: var(--ink);
-  overflow-wrap: break-word;
+:root{--editorial-italic:'Adobe Garamond Pro','AGaramondPro','Garamond Premier Pro','EB Garamond',Georgia,serif}
+article em,article i{font-family:var(--editorial-italic);font-style:italic;font-weight:400;font-synthesis:none}
+article .intro-text p.editorial-quote:not(.intro-greeting){font-synthesis:none;font-kerning:normal;font-optical-sizing:auto}
+
+/* Uniform line spacing throughout article text, including editorial quotes. */
+article,article p,article ul,article li,article h2,article h3,article h4,article blockquote,article .intro-text p:not(.intro-greeting),article .intro-text p.editorial-quote:not(.intro-greeting){line-height:1.45}
+article .intro-text p.intro-greeting{line-height:1.12}
+
+/* Introduction uses the same article measure and paragraph rhythm as the mistakes section. */
+@media screen{
+  article .intro-text.intro-vogue{max-width:none;width:auto;margin:0 0 var(--paragraph-gap);padding:0;display:block;font:inherit;color:inherit;text-align:inherit}
+  article .intro-text.intro-vogue p,article .intro-text.intro-vogue p:not(.intro-greeting),article .intro-text.intro-vogue p.intro-greeting{font:inherit;letter-spacing:normal;color:inherit;margin:0 0 var(--paragraph-gap);padding:0;max-width:none;border:0;text-wrap:wrap}
+  article .intro-text.intro-vogue p.intro-italic:not(.intro-greeting){font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:1em;font-weight:400;font-style:italic;line-height:inherit;color:inherit;margin:0 0 var(--paragraph-gap);font-synthesis:none}
+  article .intro-text.intro-vogue p:last-child:not(.intro-greeting){margin-bottom:0}
 }
-article p, article ul {
-  max-width: 62ch;
-  margin: 0 auto .85em;
-}
-article ul { padding-inline-start: 1.25em; }
-article li + li { margin-top: .35em; }
-article .intro-greeting, article h2, article h3, article h4 {
-  font-family: var(--article-display);
-  font-weight: 400;
-  line-height: 1.08;
-  text-align: center;
-  text-wrap: balance;
-  color: #111;
-}
-article .intro-greeting, article h2 {
-  max-width: 22ch;
-  margin: 0 auto .45em;
-  font-size: clamp(2.75rem, 5.4vw, 5.4rem);
-  letter-spacing: -.025em;
-}
-article h2 { margin-top: 1.35em; }
-article .intro-greeting + p {
-  max-width: 60ch;
-  margin-bottom: 1.5em;
-  font-size: 1.12em;
-  text-align: center;
-  text-wrap: pretty;
-}
-article h3 {
-  max-width: 30ch;
-  margin: 1.3em auto .55em;
-  font-size: clamp(2rem, 3.2vw, 3rem);
-}
-article h3 span {
-  display: block;
-  margin-bottom: .65em;
-  font: 400 1rem/1.3 var(--article-body);
-  font-style: italic;
-}
-article h4 {
-  margin: 1.3em auto .45em;
-  font-size: clamp(1.65rem, 2.4vw, 2.25rem);
-}
-article .intro-italic, article blockquote {
-  max-width: 48ch;
-  margin: 1.25em auto;
-  font-style: italic;
-  text-align: center;
-  text-wrap: pretty;
-}
-article blockquote { margin-top: 1.75em; font-size: 1.14em; }
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
 <main><section class="hero" aria-labelledby="guide-title"><figure class="hero-portrait"><img class="author-photo" src="./sasha-photo.jpg?v=07a091067e9a" alt="Саша Арефьева" width="854" height="1280" fetchpriority="high"></figure><div class="hero-copy"><div class="hero-title-block"><div class="eyebrow">ЛИЧНЫЕ ФИНАНСЫ<span class="eyebrow-detail">для женщин</span></div><h1 id="guide-title">Путь к финансовой свободе</h1><p class="lead">Действия, которые помогли мне</p><p class="byline"><a href="https://instagram.com/sasharefi" target="_blank" rel="noopener noreferrer">@sasharefi</a></p></div><div class="facts"><div><strong>10+ лет</strong><span>работаю в финансах</span></div><div><strong>8 лет</strong><span>проверяю систему на себе</span></div></div></div></section>
