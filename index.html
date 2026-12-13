@@ -232,14 +232,21 @@ article .practice-intro + h2.practice-heading { margin-top: 32px; padding-top: 2
 }
 article .savings-example .pinned-quote { margin: 0; }
 .savings-example img { display: block; width: 100%; height: auto; }
-.money-formulas { width: 100%; border-collapse: collapse; margin: 0 0 1.25em; font: inherit; text-align: left; }
-.money-formulas caption { text-align: left; margin-bottom: .6em; }
-.money-formulas th, .money-formulas td { padding: .55em .3em; border-block: 1px solid var(--line); vertical-align: middle; }
+.money-formulas { width: 100%; border-collapse: collapse; margin: 0 0 .85em; font-size: .9em; line-height: 1.35; text-align: left; }
+.money-formulas caption { text-align: left; margin-bottom: .35em; }
+.money-formulas th, .money-formulas td { padding: .3em .2em; border-block: 1px solid var(--line); vertical-align: middle; }
 .money-formulas th { font-weight: 400; }
-article .money-formulas strong { font-weight: 700; color: var(--ink); }
-@media (max-width: 700px) {
-  .money-formulas th, .money-formulas td { display: block; border: 0; padding: .25em 0; }
-  .money-formulas tr { display: block; border-top: 1px solid var(--line); padding: .35em 0; }
+article .money-formulas strong { white-space: nowrap; font-weight: 700; color: var(--ink); }
+@media (max-width: 760px) {
+  .money-formulas th, .money-formulas td { display: block; border: 0; padding: 0; }
+  .money-formulas tr { display: block; border-top: 1px solid var(--line); padding: .25em 0; }
+}
+@media (max-width: 470px) {
+  .savings-example > div { display: contents; }
+  .savings-example > div > :is(h3, table) { grid-column: 1 / -1; }
+  .savings-example > div > p { grid-column: 1; }
+  .savings-example > a { grid-column: 2; grid-row: 3 / span 2; }
+  .savings-example { row-gap: 0; }
 }
 </style></head>
 <body><div class="reading-progress" aria-hidden="true"></div>
